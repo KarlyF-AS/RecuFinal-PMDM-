@@ -6,5 +6,6 @@ import androidx.room.PrimaryKey
 @Entity(tableName = "puntos")
 data class PuntosEntity(
     @PrimaryKey val id: Int = 1,
+    val retoPar: String,
     val maxPoints: Int
 )
