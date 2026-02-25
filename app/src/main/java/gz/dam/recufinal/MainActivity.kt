@@ -74,7 +74,7 @@ class MainActivity : ComponentActivity() {
             }
         }
         Button(
-            onClick = { viewModel.generarSecuencia() },
+            onClick = { viewModel.generarReto() },
             enabled = estadoJuego == EstadoJuego.INICIO || estadoJuego == EstadoJuego.RETO_TERMINADO
         ) {
             Text(text = "¡Iniciar Reto!")
