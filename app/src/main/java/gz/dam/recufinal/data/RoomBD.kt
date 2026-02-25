@@ -2,6 +2,7 @@ package gz.dam.recufinal.data
 
 import android.content.Context
 import androidx.room.Database
+import androidx.room.RoomDatabase
 import kotlin.jvm.java
 
 class RoomBD {
