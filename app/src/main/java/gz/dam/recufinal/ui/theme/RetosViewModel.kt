@@ -1,13 +1,18 @@
-package gz.dam.recufinal.ui.theme;
+package gz.dam.recufinal.ui.theme
 
-import static androidx.compose.runtime.SnapshotStateKt.mutableStateOf;
+import androidx.compose.runtime.mutableStateOf
 
-import gz.dam.recufinal.data.DAO.PuntosDAO;
+internal class {
+    inner class RetosViewModel
 
-public class RetosViewModel(private val puntosDAO:PuntosDAO) : ViewModel() {
+    fun ViewModel() {
 //    val juego = Retos()
 //    var ronda by mutableStateOf(0)
 
-    var estadoReto by mutableStateOf(EstadoJuego.INICIO)
-    var puntos by mutableStateOf(0)
+        var estadoReto:
+        var puntos by mutableStateOf(0)
+        var estadoJuego by mutableStateOf(EstadoJuego.INICIO)
+        var by: puntos
+        mutableStateOf<Int?>(0)
+    }
 }
