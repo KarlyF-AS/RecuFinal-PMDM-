@@ -52,13 +52,15 @@ class MainActivity : ComponentActivity() {
         val estadoJuego = viewModel.estadoJuego
         val punto = viewModel.puntos
         val reto = viewModel.retos
+        val descripcion = viewModel.desReto
 
         Column(
             modifier = Modifier.fillMaxSize(),
             verticalArrangement = Arrangement.Center
         ){
             Text(text = "Reto: $reto", modifier = Modifier.padding(16.dp), fontSize = 35.sp)
-            Text(viewModel.texto)
+            Text(text = "Descripción: $descripcion")
+
             Text(text = "Puntos: $punto")
             Row{
                 Box(
@@ -68,7 +70,7 @@ class MainActivity : ComponentActivity() {
                         .clip(CircleShape)
                         .background(colores)
                         .clickable(enabled = estadoJuego == EstadoJuego.ESPERANDO_CLICK) {
-                            viewModel.validarReto(pos)
+                            viewModel.validarRetoVM(1)
                         }
                 )
             }

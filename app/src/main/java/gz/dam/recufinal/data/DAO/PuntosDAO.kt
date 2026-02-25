@@ -11,6 +11,9 @@ interface PuntosDAO {
     @Query("SELECT maxPoints FROM puntos WHERE id = 10")
     suspend fun getMaxPoints(): Int?
 
+    @Query("SELECT descripcion FROM puntos;")
+    suspend fun getdescripcion(): String?
+
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertPuntos(puntos:PuntosEntity)
 }
