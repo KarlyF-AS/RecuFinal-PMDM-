@@ -1,11 +1,11 @@
 package gz.dam.recufinal.data
 
-import com.example.RecuFinal.DAO.PuntosDAO
 import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
-import com.example.RecuFinal.data.Entity.PuntosEntity
+import com.example.recufinal.data.DAO.PuntosDAO
+import com.example.recufinal.data.Entity.PuntosEntity
 import kotlin.jvm.java
 
 class RoomBD {

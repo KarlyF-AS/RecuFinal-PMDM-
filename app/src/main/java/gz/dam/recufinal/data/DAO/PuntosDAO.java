@@ -4,9 +4,7 @@ import androidx.room.Dao;
 import androidx.room.Insert;
 import androidx.room.OnConflictStrategy;
 import androidx.room.Query;
-
-import com.example
-import com.example.RecuFinal.data.Entity.PuntosEntity;
+import com.example.recufinal.data.Entity.PuntosEntity;
 
 @Dao
 interface PuntosDAO {

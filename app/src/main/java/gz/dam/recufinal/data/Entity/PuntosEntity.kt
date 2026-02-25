@@ -1,4 +1,4 @@
-package com.example.iniciosimondice.data.Entity
+package com.example.recufinal.data.Entity
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
