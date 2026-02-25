@@ -1,15 +1,18 @@
 package gz.dam.recufinal.data
 
+import com.example.RecuFinal.DAO.PuntosDAO
 import android.content.Context
 import androidx.room.Database
+import androidx.room.Room
 import androidx.room.RoomDatabase
+import com.example.RecuFinal.data.Entity.PuntosEntity
 import kotlin.jvm.java
 
 class RoomBD {
-    @Database(entities = [RecordEntity::class], version = 1)
+    @Database(entities = [PuntosEntity::class], version = 1)
     abstract class RoomDB : RoomDatabase() {
 
-        abstract fun recordDAO(): RecordDAO
+        abstract fun puntosDAO(): PuntosDAO
 
         companion object {
             @Volatile
@@ -20,7 +23,7 @@ class RoomBD {
                     val instance = Room.databaseBuilder(
                         context.applicationContext,
                         RoomDB::class.java,
-                        "record_database"
+                        "puntos_database"
                     ).build()
                     INSTANCE = instance
                     instance
